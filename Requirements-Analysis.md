@@ -8,5 +8,19 @@ Make it easy for web developers to find ready-made, accessible components to use
   * *Frameworks* – CSS and Code libraries with a variety of templates and widgets
   * *Templates* – HTML snippets that can be filled in by developers or authoring tools, for example an article template
   * *Widgets* – Packages of HTML/CSS and JavaScript that enable interactive functions, for example a date picker
+* Have <mark>someone</mark> review the submissions and test for basic accessibility
+* Publish reviewed submissions
+* Give the community an opportunity to rate the component
 
 ## Functionality
+
+A list of functionality that should be present:
+
+* Submit component
+* Update component
+* Remove component
+* Vote on component
+* Download component
+* Have different versions of components
+* View components
+* Sort/filter components

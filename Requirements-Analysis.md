@@ -25,3 +25,8 @@ A list of functionality that should be present:
 * Have different versions of components
 * View components
 * Sort/filter components
+
+## Open questions
+
+* SSO using W3C accounts
+* Pull github project information (Pull requests ect.)

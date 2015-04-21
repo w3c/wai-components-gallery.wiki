@@ -20,6 +20,7 @@ A list of functionality that should be present:
 * Update component
 * Remove component
 * Vote on component
+* Add comments to components
 * Download component
 * Have different versions of components
 * View components

@@ -10,7 +10,7 @@ Make it easy for web developers to find ready-made, accessible components to use
   * *Widgets* – Packages of HTML/CSS and JavaScript that enable interactive functions, for example a date picker
 * Have <mark>someone</mark> review the submissions and test for basic accessibility
 * Publish reviewed submissions
-* Give the community an opportunity to rate the component
+* Give the community an opportunity to rate or discuss components
 
 ## Functionality
 

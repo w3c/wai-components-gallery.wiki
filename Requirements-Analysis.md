@@ -1,6 +1,8 @@
 ## Purpose
 
-Make it easy for web developers to find ready-made, accessible components to use in their projects by providing a community-vetted list of accessible web components that are ready to use. Components include frameworks, templates and widgets.
+**Make it easy for web developers to find ready-made, accessible components to use in their projects by providing a community-vetted list of accessible web components that are ready to use. Components include frameworks, templates and widgets.**
+
+---
 
 ## Approach
 

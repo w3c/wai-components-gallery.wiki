@@ -1,11 +1,11 @@
 ## Purpose
 
-Make it easy for web developers to find ready-made, accessible components to use in their projects.
+Make it easy for web developers to find ready-made, accessible components to use in their projects by providing a community-vetted list of accessible web components that are ready to use. Components include frameworks, templates and widgets.
 
 ## Approach
 
 * Create a repository of accessibility components, such as:
-  * *Frameworks* – CSS and Code libraries with a variety of templates and widgets
+  * *Frameworks* – CSS and code libraries with a variety of templates and widgets
   * *Templates* – HTML snippets that can be filled in by developers or authoring tools, for example an article template
   * *Widgets* – Packages of HTML/CSS and JavaScript that enable interactive functions, for example a date picker
 * Have <mark>someone</mark> (Community?) review the submissions and test for basic accessibility

@@ -11,8 +11,10 @@
   * *Templates* – HTML snippets that can be filled in by developers or authoring tools, for example an article template
   * *Widgets* – Packages of HTML/CSS and JavaScript that enable interactive functions, for example a date picker
 * Have <mark>someone</mark> (Community?) review the submissions and test for basic accessibility
+* We need clear guidelines for submission
 * Publish reviewed submissions
 * Give the community an opportunity to rate or discuss components
+
 
 ## Functionality
 
@@ -21,14 +23,24 @@ A list of functionality that should be present:
 * Submit component
 * Update component
 * Remove component
-* Vote on component
+* Vote on component (Either 5 stars or up/downvote or just “like”?)
 * Add comments to components
 * Download component
 * Have different versions of components
 * View components
 * Sort/filter components
 
+## Possible Github data that can be used
+
+* Activity data
+    - Pull requests
+    - Open issues
+    - Closed issues in the last few weeks (as a ratio to the overall issues)
+* Collaborators
+* Submitter profile information
+* Stars & Forks
+
 ## Open questions
 
-* SSO using W3C accounts
-* Pull github project information (Pull requests ect.)
+* SSO using W3C accounts via WordPress? see [Technical Challenges](technical-challences)…
+* Handling of Forks on Github?!

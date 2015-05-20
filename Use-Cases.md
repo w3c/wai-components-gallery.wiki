@@ -1,0 +1,19 @@
+## Use Cases
+
+* An web development agency wants to implement a date picker into a website. It is able to reduce the items shown to only date relevant widgets by either entering “date” into the search field or by selecting appropriate categories.
+
+* An accessibility organization submits an accessible web component, for example a date picker. The representative of the organization logs onto the system with his W3C account and fills out the submission form.
+
+* A web developer needs to quickly decide on which component to use in their project. They filter the list of entries and compare the components based on the metrics the tool provides.
+
+* A project manager is creating a list of accessible web components that their team is supposed to use in a project for consistency.
+
+* An evaluator finds accessibility errors on a website or web page that are specific to a certain widget. They provide a link to a view of the gallery that is already narrowed down to the specific type of widget.
+
+* An agency is required to use open source components in their projects. There is a filter option that allows to display only tools with a certain license.
+
+* A web developer is searching a web component for a long-living project. To be able to determine which component to use, the developer can see the latest update date of the component and other metrics. They also find the link to the support page of the component.
+
+* An evaluator has a look at a component and notes accessibility issues. They log into the gallery and vote the component down. They get the opportunity to leave a comment with the vote. It is proposed that they open an issue in the component’s issue tracker.
+
+* An evaluator has a look at a component and notes the use of accessibility best practices. They log into the gallery and vote the component up. They get the opportunity to leave a comment with the vote.

@@ -36,8 +36,3 @@ A list of functionality that should be present:
 * Collaborators
 * Submitter profile information
 * Stars & Forks
-
-## Open questions
-
-* SSO using W3C accounts via WordPress? see [Technical Challenges](technical-challences)…
-* Handling of Forks on Github?!

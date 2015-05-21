@@ -25,32 +25,6 @@ See [use cases page](use-cases).
   * Users with W3C account can up vote or down vote components, those votes are displayed publicly on the profile of that user and on the individual component
   * Users can also add comments to components
 
+## Technical Challenges
 
-## Functionality
-
-A list of functionality that should be present:
-
-* Submit component
-* Update component
-* Remove component
-* Vote on component (Either 5 stars or up/downvote or just “like”?)
-* Add comments to components
-* Download component
-* Have different versions of components
-* View components
-* Sort/filter components
-
-## Possible Github data that can be used
-
-* Activity data
-    - Pull requests
-    - Open issues
-    - Closed issues in the last few weeks (as a ratio to the overall issues)
-* Collaborators
-* Submitter profile information
-* Stars & Forks
-
-## Open questions
-
-* SSO using W3C accounts via WordPress? see [Technical Challenges](technical-challences)…
-* Handling of Forks on Github?!
+* See [Technical Challenges](technical-challences)…

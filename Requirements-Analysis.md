@@ -4,6 +4,10 @@
 
 ---
 
+## Use Cases
+
+See [use cases page](use-cases).
+
 ## Approach
 
 * Create a repository of accessibility components, such as:

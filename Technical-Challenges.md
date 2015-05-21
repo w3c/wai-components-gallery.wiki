@@ -1,9 +1,26 @@
 ## Needs
 
 * A system for managing user accounts (most likely based on W3C LDAP)
-* Could be based on WordPress
-    - Advantages: Is already integrated with W3C accounts in the CGs, the backend is very accessible, the frontend should be easily accessible as well.
-    - Disadvantages: Needs to be updated regularly
+  * Could be based on WordPress
+    - Advantages:
+      - it’s already integrated with W3C accounts in the CGs
+      - the backend is very accessible
+      - the frontend should be easily accessible as well
+      - it is easy to extend
+      - a lot of people know their way around WordPress
+    - Disadvantages:
+      - needs to be updated regularly
+      - comes with some additional baggage that we don’t use
+  * Or some self-made system
+    - Advantages:
+      - tailored to our needs
+      - lean
+      - more focused
+      - more difficult target for security exploits
+    - Disadvantages:
+      - more work, especially integration with the W3C accounts
+      - everything needs to be done by us
+      - the one who creates the system is the (only) one who knows how it works
 * Repositories could have a `.components-info` [working title] file with detailed information, much like [package.json files](https://github.com/w3c/wai-wcag-quickref/blob/gh-pages/package.json)
 * Linking to Github might be another possibility
     - We could query a lot of information from Github using its API, including (to display for information purposes)

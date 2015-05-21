@@ -1,5 +1,3 @@
-## Use Cases
-
 * An web development agency wants to implement a date picker into a website. It is able to reduce the items shown to only date relevant widgets by either entering “date” into the search field or by selecting appropriate categories.
 
 * An accessibility organization submits an accessible web component, for example a date picker. The representative of the organization logs onto the system with his W3C account and fills out the submission form.

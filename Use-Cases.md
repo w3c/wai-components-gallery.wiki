@@ -6,7 +6,7 @@
 
 * A project manager is creating a list of accessible web components that their team is supposed to use in a project for consistency.
 
-* An evaluator finds accessibility errors on a website or web page that are specific to a certain widget. They provide a link to a view of the gallery that is already narrowed down to the specific type of widget.
+* An evaluator finds accessibility errors on a website or web page that are specific to a certain widget. As a repair suggestion in their report, they provide a link to a view of the gallery that is already narrowed down to the specific type of widget.
 
 * An agency is required to use open source components in their projects. There is a filter option that allows to display only tools with a certain license.
 

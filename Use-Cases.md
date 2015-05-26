@@ -6,14 +6,14 @@
 
 * A project manager is creating a list of accessible web components that their team is supposed to use in a project for consistency.
 
+* A project manager wants to send the link to one tool to their team. They can use the share link that allows to copy and paste a direct link too the tool.
+
 * An evaluator finds accessibility errors on a website or web page that are specific to a certain widget. As a repair suggestion in their report, they provide a link to a view of the gallery that is already narrowed down to the specific type of widget.
 
 * An agency is required to use open source components in their projects. There is a filter option that allows to display only tools with a certain license.
 
-* ((A web developer maintaining a website wants to use a well-supported component To be able to determine which component to use, the developer can see the latest update date of the component and other metrics. They also find the link to the support page of the component to roll that in into the next release.))
+* A web developer maintaining a website wants to use a well-supported component. To be able to determine which component to use, they compare the latest update date of the component and other relevant information. They also find the link to the latest version to use in into their next release.
 
 * Somebody notes an accessibility issue with a component. They log into the gallery and vote the component down. They get the opportunity to leave a comment with the vote. It is proposed that they open an issue in the component’s issue tracker.
 
 * Someone notes accessibility best practices with a component. They log into the gallery and vote the component up. They get the opportunity to leave a comment with the vote.
-
-* ((Deep linking -> share widget.))

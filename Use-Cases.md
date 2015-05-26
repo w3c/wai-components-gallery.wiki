@@ -15,3 +15,5 @@
 * Somebody notes an accessibility issue with a component. They log into the gallery and vote the component down. They get the opportunity to leave a comment with the vote. It is proposed that they open an issue in the component’s issue tracker.
 
 * Someone notes accessibility best practices with a component. They log into the gallery and vote the component up. They get the opportunity to leave a comment with the vote.
+
+* ((Deep linking -> share widget.))

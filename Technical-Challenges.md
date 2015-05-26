@@ -28,7 +28,7 @@
       - Number of open issues
       - Github Repo owner information
       - [… more possibilities below …](#possible-github-data-that-can-be-used)
-* [Eric — I have the feeling that we don’t really need this.] Some members of the community would be trusted parties, so if they vote for or against something that would carry more weight than from others-
+* [Eric — I have the feeling that we don’t really need this.] Some members of the community would be trusted parties, so if they vote for or against something that would carry more weight than from others.
 
 ## Functionality
 

@@ -1,6 +1,6 @@
 ## Purpose
 
-**Make it easy for web developers to find ready-made, accessible components to use in their projects by providing a list of accessible web components that are ready to use.** Components include frameworks, templates and widgets. The user interface of the list will provide options to sort tagged components for a better findability. Users will have a possibility to provide feedback on every component to ensure a good quality of the components.
+**Make it easy for web developers to find ready-made, accessible components to use in their projects by providing a repository of accessible web components that are ready to use.** Components include frameworks, templates and widgets. The user interface of the repository will provide options to sort tagged components for a better findability. Users will have a possibility to provide feedback on every component to ensure a good quality of the components.
 
 ---
 

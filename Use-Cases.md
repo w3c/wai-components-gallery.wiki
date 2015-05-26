@@ -10,7 +10,7 @@
 
 * An agency is required to use open source components in their projects. There is a filter option that allows to display only tools with a certain license.
 
-* [[A web developer is searching a web component for a long term project. To be able to determine which component to use, the developer can see the latest update date of the component and other metrics. They also find the link to the support page of the component.]]
+* ((A web developer is searching a web component for a long term project. To be able to determine which component to use, the developer can see the latest update date of the component and other metrics. They also find the link to the support page of the component.))
 
 * An evaluator has a look at a component and notes accessibility issues. They log into the gallery and vote the component down. They get the opportunity to leave a comment with the vote. It is proposed that they open an issue in the component’s issue tracker.
 

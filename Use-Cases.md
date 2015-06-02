@@ -1,3 +1,5 @@
+**[Back to EOWG Wiki home page](https://www.w3.org/WAI/EO/wiki/Main_Page)** | [Back to components gallery home page](../wiki)
+
 * An web development agency wants to implement a date picker into a website. It is able to reduce the items shown to only date relevant widgets by either entering “date” into the search field or by selecting appropriate categories.
 
 * A web developer submits an accessible web component, for example a date picker. They log onto the system with his W3C account and fills out the submission form.

@@ -1,3 +1,5 @@
+**[Back to EOWG Wiki home page](https://www.w3.org/WAI/EO/wiki/Main_Page)** | [Back to components gallery home page](../wiki)
+
 ## Needs
 
 * A system for managing user accounts (most likely based on W3C LDAP)

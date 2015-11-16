@@ -17,9 +17,7 @@ This is an overview of possible content types and fields inside them:
 - Development URL (URL, most likely Github)
 - Tags
 
-## Components*
-
-\* The name needs to change to make sure there is no confusion with “Web Components”. Things in this category are enclosed interface elements.
+## Widgets
 
 - Name
 - Vendor (Relation)
@@ -30,7 +28,20 @@ This is an overview of possible content types and fields inside them:
 - Development URL (URL, most likely Github)
 - Tags
 
-## Articles/Publications
+## Frameworks
+
+Collections of Widgets and Templates that work together seamlessly
+
+- Name
+- Vendor (Relation)
+- Description
+- Image/Screenshot
+- Website (URL)
+- Accessibility statement (URL)
+- Development URL (URL, most likely Github)
+- Tags
+
+## _Articles/Publications (possibly V2)_
 
 - Name
 - Vendor (Relation)

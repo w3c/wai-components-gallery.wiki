@@ -6,7 +6,7 @@
 * Requirements: [Requirements Analysis](requirements-analysis), including [Use Cases](use-cases) and [Technical Challenges](technical-challenges)
 
 ## Current Work
-* Defining [content types and fields]
+* Defining [content types and fields](content-files-and-fields)
 
 ## Planning
 

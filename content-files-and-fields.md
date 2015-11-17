@@ -46,6 +46,6 @@ Collections of Widgets and Templates that work together seamlessly
 - Name
 - Vendor (Relation)
 - Description
-- Image/Screenshot
+- Image/Screenshot (maybe using the Facebook image)
 - URL
 - Tags

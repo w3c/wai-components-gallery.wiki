@@ -41,7 +41,7 @@ Collections of Widgets and Templates that work together seamlessly
 - Development URL (URL, most likely Github)
 - Tags
 
-## _Articles/Publications (possibly V2)_
+## Articles/Publications
 
 - Name
 - Vendor (Relation)

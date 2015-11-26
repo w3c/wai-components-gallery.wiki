@@ -16,6 +16,6 @@
 
 * A web developer maintaining a website wants to use a well-supported component. To be able to determine which component to use, they compare the latest update date of the component and other relevant information. They also find the link to the latest version to use in into their next release.
 
-* Somebody notes an accessibility issue with a component. They log into the gallery and vote the component down. They get the opportunity to leave a comment with the vote. It is proposed that they open an issue in the component’s issue tracker.
+* Somebody notes an accessibility issue with a component. They log into the gallery and vote the component down. They get the opportunity to leave a comment with the vote. It is suggested that they open an issue in the component’s issue tracker.
 
 * Someone notes accessibility best practices with a component. They log into the gallery and vote the component up. They get the opportunity to leave a comment with the vote.

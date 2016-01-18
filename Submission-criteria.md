@@ -11,7 +11,7 @@ The following guidelines are required to be met by all submissions to the {Web C
 
 3. Every component needs to conform to the WCAG 2.0 success criteria. If authoring tasks are performed using a component, it needs to conform to ATAG 2.0.
 
-4. The submitter submits the best information available to them.
+4. The submitter makes sure that the submitted information is correct.
 
 5. Submissions by the creator/developer of a component are preferred.
 

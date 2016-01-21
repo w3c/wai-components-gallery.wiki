@@ -15,4 +15,4 @@ The following guidelines are required to be met by all submissions to the {Web C
 
 5. Submissions by the creator/developer of a component are preferred.
 
-6. W3C reserves the right to reject components that do not meet the aforementioned requirements, as well as advertisement (SPAM).
+6. W3C reserves the right to reject or remove components that do not meet the aforementioned requirements, as well as advertisement (SPAM).

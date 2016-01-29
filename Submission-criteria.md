@@ -9,7 +9,7 @@ The following guidelines are required to be met by all submissions to the {Web C
   * **Widgets** – Packages of HTML/CSS and JavaScript that enable interactive functions, for example a date picker
   * **Frameworks** – CSS and code libraries with a variety of templates and widgets
 
-3. Every component needs to conform to the WCAG 2.0 success criteria. If authoring tasks are performed using a component, it needs to conform to ATAG 2.0.
+3. Every component needs to conform to the WCAG 2.0 AA success criteria. If authoring tasks are performed using a component, it needs to conform to ATAG 2.0 AA.
 
 4. The submitter makes sure that the submitted information is correct.
 

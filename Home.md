@@ -2,7 +2,7 @@
 
 ## Main Resources
 
-* Prototype: TBA
+* Prototype: [Rolling draft](https://www.w3.org/blog/wai-components-gallery/)
 * Requirements: [Requirements Analysis](requirements-analysis), including [Use Cases](use-cases) and [Technical Challenges](technical-challenges)
 
 ## Current Work

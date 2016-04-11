@@ -35,7 +35,7 @@ the Accessible UI Components List:
         from an [accessibility review
         process](https://make.wordpress.org/themes/handbook/review/accessibility/).
 
-6.  The submitter makes sure that the submitted information is correct.
+6.  The submitter is responsible for submitting only correct information.
 
 
 W3C reserves the right to reject or remove components that do not

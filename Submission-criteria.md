@@ -37,9 +37,8 @@ the Accessible UI Components List:
 
 6.  The submitter is responsible for submitting only correct information.
 
+Submissions by the creators/developers of UI Components are encouraged.
 
 W3C reserves the right to reject or remove components that do not
     meet the aforementioned requirements, as well as advertisements
     (spam).
-
-Submissions by the creators/developers of UI Components are encouraged.

@@ -1,1 +1,10 @@
-TBD
+* [ ] http://whatsock.com/tsg/
+* [ ] http://whatsock.com/tsg/Coding%20Arena/ARIA%20and%20Non-ARIA%20Accordions/ARIA%20Accordion%20(Internal%20Content)/demo2.htm
+* [ ] http://humaan.com/modaal/
+* [ ] http://accessibility.oit.ncsu.edu/blog/2015/02/13/the-incredible-accessible-modal-window-version-3/
+* [ ] http://examples.simplyaccessible.com/modal.js/* 
+* [ ] http://alastairc.ac/gists/7340946/PopOvers-Content.html
+* [ ] http://www.coolfields.co.uk/2011/12/specification-for-an-accessible-lightbox/
+* [ ] http://www.nczonline.net/blog/2013/02/12/making-an-accessible-dialog-box/
+* [ ] http://www.smashingmagazine.com/2014/09/15/making-modal-windows-better-for-everyone/
+* [ ] http://www.webaxe.org/accessible-date-pickers/

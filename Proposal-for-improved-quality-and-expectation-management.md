@@ -18,9 +18,9 @@
 2. **Highlight Vetting Process:** Clarify that the process relies primarily on self-declaration, possibly by using a sub-title and/or a prominent intro paragraph.
 3. **Highlight Feedback Process:** Currently the "report a problem" is fairly subtle - consider making it much more prominent to (1) encourage community feedback and (2) indicate that entries may have problems.
 4. **Provide 'Statement-Builder':** Currently submitters must confirm accessibility but do not need to provide an accessibility statement. We should provide a required form for submitters to declare:
- ** The level of WCAG and ATAG the components conform to;
- ** The specific Success Criteria that they meet or not;
- ** The accessibility-support baseline assumptions made.
+* The level of WCAG and ATAG the components conform to;
+* The specific Success Criteria that they meet or not;
+* The accessibility-support baseline assumptions made.
 5. **Better Highlight Statements:** The accessibility statements provided during the submission process should be clearly identifiable from the front-end, to communicate the status more clearly.
 6. **Provide Commenting Function:** In addition to "report an issue", anyone should be able to discuss components. Comments are publicly archived and also sent to the submitters. This provides a way to openly discuss any issues and limitations, but also a service for submitters to provide clarification and receive feedback. We do not expect much need for moderation resources, maybe similar to the tools list mailing list (very low traffic).
 7. **Highlight Comments Threads:** Make the discussion threads visible from the front-end, so that users are more encouraged to read up on the potential issues and limitations of the components, and to encourage further feedback.

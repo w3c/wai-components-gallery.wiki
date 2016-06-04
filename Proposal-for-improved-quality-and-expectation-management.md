@@ -16,7 +16,9 @@
 
 2. **Improve Transparency:** This includes enforcing more detailed declaration of accessibility conformance during submission, and providing this more clearly on the front-end. It also includes highlighting any disputes.
 
-3. **Engage the Community:** Recruit volunteers from the community who are interested in reviewing and discussing entries. They are _not_ gate-keepers or acting on behalf of W3C/WAI. They are active feedback providers.
+3. **Encourage Component Owner Responsibility:** By asking owners to submit their components, they’d want the information to be correct. Also they are the best to know the goals and limitations of their products.
+
+4. **Engage the Community:** Recruit volunteers from the community who are interested in reviewing and discussing entries. They are _not_ gate-keepers or acting on behalf of W3C/WAI. They are active feedback providers.
 
 # Detailed Action Plan
 

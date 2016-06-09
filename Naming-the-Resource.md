@@ -10,7 +10,7 @@ The current title is “Accessible UI Components List”. There are some conside
 3. We want to avoid:
   - Any impression that the components are tested accessible by W3C.
 
-Brainstorming:
+Brainstorming titles:
 
 - List of accessibility-ready UI Components
 - List of accessibility-aware UI Components
@@ -19,3 +19,6 @@ Brainstorming:
 - UI Component Community Collection
 - Community-Collected UI Components
 - Self-assessed accessibility-aware UI Components
+- Crowd sourced UI Components List - intended for accessibility
+
+Brainstorming disclaimer language:

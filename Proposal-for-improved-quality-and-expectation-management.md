@@ -22,7 +22,7 @@
 
 ## Detailed Action Plan
 
-1. **Improve Resource Title:** Consider a different title to "Accessible UI Components", to better clarify that the components are not necessarily accessible in every situation.
+1. **Improve Resource Title:** Consider a different title to "Accessible UI Components", to better clarify that the components are not necessarily accessible in every situation. [➡ Naming the Resource][naming]
 
 2. **Highlight Vetting Process:** Clarify that the process relies primarily on self-declaration, possibly by using a sub-title and/or a prominent intro paragraph.
 
@@ -48,3 +48,5 @@
 11. **Impose Re-Evaluation:** Submission criteria should require submitters to update their entries yearly. This includes revising and resubmitting the accessibility declaration, to ensure its currency. Submitters receive an email to remind them 60 and 30 days prior to the deadline. Not responding results in removal of the entry (for a period at least?).
 
 12. **Review and Revise Policies:** Revise the submission criteria, disclaimers, and any other instructions to better reflect the process and expectations for both the public and submitters.
+
+[naming]: https://github.com/w3c/wai-components-gallery/wiki/Naming-the-Resource/_edit

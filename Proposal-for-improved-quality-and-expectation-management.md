@@ -1,16 +1,16 @@
-# Problem Description
+## Problem Description
 
-1. **The level of vetting and vetting process is unclear.** In fact, the tool is titled "Accessible UI Components", which implies 'fully accessible' to many people. However, the model relies on self-declaration of accessibility.
+1. **The level of vetting and vetting process is unclear.** In fact, the tool is titled “Accessible UI Components”, which implies _fully accessible_ to many people. However, the list relies on self-declaration of accessibility.
 
-2. **The quality expectation for WAI resources is rather high.** Many people just want to 'grab and go'. They rightfully expect that WAI resources are fully accessible. However, it is unclear that these are not WAI resources.
+2. **The quality expectation for WAI resources is rather high.** Many people just want to _“grab and go”_. They rightfully expect that WAI resources are fully accessible. However, it is unclear that these are not WAI resources.
 
 3. **There is no absolute accessibility for all situations.** Even the best components might not work in all assistive technology and web browser combinations. People need to understand the components that they are adopting.
 
 4. **Fully vetting is not scalable.** Checking every entry and keeping the entry status up-to-date is very resource intensive. We need a more flexible and dynamic model to be able to handle larger amounts of entries.
 
-5. **Need to avoid misuse of the system.** This includes posting bad code for self-promotion, malicious use (eg. spam and spyware etc.), and misusing the system as a free 'check your component' service. We need serious entries.
+5. **Need to avoid misuse of the system.** This includes posting bad code for self-promotion, malicious use (eg. spam and spyware etc.), and misusing the system as a free “check your component” service. We need serious entries.
 
-# Proposed Approach
+## Proposed Approach
 
 1. **Manage Expectations:** This includes rethinking the resource title, presenting relevant parts of the disclaimer more clearly, and making it clear that the entries rely largely on self-declaration without rigorous vetting.
 
@@ -20,15 +20,15 @@
 
 4. **Engage the Community:** Recruit volunteers from the community who are interested in reviewing and discussing entries. They are _not_ gate-keepers or acting on behalf of W3C/WAI. They are active feedback providers.
 
-# Detailed Action Plan
+## Detailed Action Plan
 
 1. **Improve Resource Title:** Consider a different title to "Accessible UI Components", to better clarify that the components are not necessarily accessible in every situation.
 
 2. **Highlight Vetting Process:** Clarify that the process relies primarily on self-declaration, possibly by using a sub-title and/or a prominent intro paragraph.
 
-3. **Highlight Feedback Process:** Currently the "report a problem" is fairly subtle - consider making it much more prominent to (1) encourage community feedback and (2) indicate that entries may have problems.
+3. **Highlight Feedback Process:** Currently the “report a problem” is fairly subtle – consider making it much more prominent to (1) encourage community feedback and (2) indicate that entries may have problems.
 
-4. **Provide 'Statement-Builder':** Currently submitters must confirm accessibility but do not need to provide an accessibility statement. We should provide a required form for submitters to declare:
+4. **Provide “Statement-Builder”:** Currently submitters must confirm accessibility but do not need to provide an accessibility statement. We should provide a required form for submitters to declare:
     * The level of WCAG and ATAG the components conform to;
     * The specific Success Criteria that they meet or not;
     * The accessibility-support baseline assumptions made.

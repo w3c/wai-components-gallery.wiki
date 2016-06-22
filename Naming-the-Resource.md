@@ -11,6 +11,10 @@ The current title is “Accessible UI Components List”. There are some conside
   - Any impression that the components are tested accessible by W3C.
 
 Brainstorming titles:
+- UI Components from the global accessibility community
+- Crowdsourced UI Components - built for accessibility
+- UI Component Chooser - submitted by web accessibility community
+
 
 - List of accessibility-ready UI Components
 - List of accessibility-aware UI Components

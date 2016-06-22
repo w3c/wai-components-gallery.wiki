@@ -42,7 +42,8 @@
 
 7. **Highlight Comments Threads:** Make the discussion threads visible from the front-end, so that users are more encouraged to read up on the potential issues and limitations of the components, and to encourage further feedback.
 
-8. **Involve Reputable Experts and impose sanity checks:** Leverage the interest of individuals from the community who volunteers 2 hours per week to “sanity check” new entries and provide feedback. This should seed and encourage community participation, and also some level of self-regulation (eg. “trolling” and other such issues). It also
+8. **Involve Reputable Experts and Impose Sanity Checks:** Leverage the interest of individuals from the community who volunteers 2 hours per week to “sanity check” new entries and provide feedback. This should seed and encourage community participation, and also some level of self-regulation (eg. “trolling” and other such issues).
+    Encourage experts to identify and document issues with the “sanity checks” when carrying them out and add to a living rules document.
 
 9. **Impose Owner Submissions:** Currently anyone can submit an entry for any component. Given this new process and measures, it will be necessary that submissions come from the owners/developers/vendors directly. They need to declare that they are authorized to represent the component.
 

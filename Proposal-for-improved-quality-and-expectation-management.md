@@ -15,6 +15,7 @@
 2. **Improve Transparency:** This includes enforcing more detailed declaration of accessibility conformance during submission, and providing this more clearly on the front-end. It also includes highlighting any disputes.
 
 3. **Encourage Component _Owner_ Responsibility:** By asking owners to submit their components, they’d want the information to be correct. Also they are the best to know the goals and limitations of their products.
+    _Note:_ Owner is the general term for the creator or the creating organization of the component, not necessary an individual person.
 
 4. **Encourage Component _User_ Responsibility:** Encourage component users to provide comments and to check the tools for applicability in their specific situation.
 

@@ -23,6 +23,7 @@
 1. **Improve Resource Title:** Consider a different title to “Accessible UI Components List”, to better clarify that
     * the components might not necessarily accessible in every situation.
     * the information is supplied by vendors.
+
 [➡ Naming the Resource][naming]
 
 2. **Highlight Vetting Process:** Clarify that information relies primarily on self-declaration, possibly by using a sub-title and/or a prominent intro paragraph.

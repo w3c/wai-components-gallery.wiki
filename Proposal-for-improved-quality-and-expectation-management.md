@@ -10,21 +10,20 @@
 5. **Need to avoid misuse of the system.** This includes posting bad code for self-promotion, malicious use (eg. spam and spyware etc.), and misusing the system as a free “check your component” service. We need serious entries.
 
 ## Proposed Approach
-
 1. **Manage Expectations:** This includes rethinking the resource title, presenting relevant parts of the disclaimer more clearly, and making it clear that the entries rely largely on self-declaration without rigorous vetting.
 
-2. **Encourage Component Owner Responsibility:** By asking owners to submit their components, they’d want the information to be correct. Also they are the best to know the goals and limitations of their products.
+2. **Improve Transparency:** This includes enforcing more detailed declaration of accessibility conformance during submission, and providing this more clearly on the front-end. It also includes highlighting any disputes.
 
-3. **Improve Transparency:** This includes enforcing more detailed declaration of accessibility conformance during submission, and providing this more clearly on the front-end. It also includes highlighting any disputes.
+3. **Encourage Component _Owner_ Responsibility:** By asking owners to submit their components, they’d want the information to be correct. Also they are the best to know the goals and limitations of their products.
 
-4. **Engage the Community:** Recruit volunteers from the community who are interested in reviewing and discussing entries. They are _not_ gate-keepers or acting on behalf of W3C/WAI. They are active feedback providers.
+4. **Encourage Component _User_ Responsibility:** Encourage component users to provide comments and to check the tools for applicability in their specific situation.
+
+5. **Engage the Community:** Recruit volunteers from the community who are interested in reviewing and discussing entries. They are _not_ gate-keepers or acting on behalf of W3C/WAI. They are active feedback providers.
 
 ## Detailed Action Plan
 1. **Improve Resource Title:** Consider a different title to “Accessible UI Components List”, to better clarify that
-
     * the components might not necessarily accessible in every situation.
     * the information is supplied by vendors.
-
     [➡ Naming the Resource][naming]
 
 2. **Highlight Vetting Process:** Clarify that information relies primarily on self-declaration, possibly by using a sub-title and/or a prominent intro paragraph.
@@ -42,8 +41,9 @@
 
 7. **Highlight Comments Threads:** Make the discussion threads visible from the front-end, so that users are more encouraged to read up on the potential issues and limitations of the components, and to encourage further feedback.
 
-8. **Involve Reputable Experts and Impose Sanity Checks:** Leverage the interest of individuals from the community who volunteers 2 hours per week to “sanity check” new entries and provide feedback. This should seed and encourage community participation, and also some level of self-regulation (eg. “trolling” and other such issues).
-    Encourage experts to identify and document issues with the “sanity checks” when carrying them out and add to a living rules document.
+8. **Involve Reputable Experts:** Leverage the interest of individuals from the community who volunteers 2 hours per week to check new entries and review feedback on existing entries. This should seed and encourage community participation, and also some level of self-regulation (eg. “trolling” and other such issues).
+
+9. **Impose Sanity Checks:** Every component is checked for basic accessibility hurdles shortly after submission. The criteria for checks is available publicly and can be updated on a regular basis for clarification and other additions that come up during the checking process.
 
 9. **Impose Owner Submissions:** Currently anyone can submit an entry for any component. Given this new process and measures, it will be necessary that submissions come from the owners/developers/vendors directly. They need to declare that they are authorized to represent the component.
 
@@ -54,7 +54,7 @@
 12. **Review and Revise Policies:** Revise or create
     * submission criteria,
     * disclaimers,
-    * information on the sanity check processes and rules (in a “living document”),
+    * information on the sanity check processes and rules,
     * and any other instructions to better reflect the process and expectations for both the public and submitters.
 
 [naming]: https://github.com/w3c/wai-components-gallery/wiki/Naming-the-Resource/_edit
